@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "game": {
+    "version": "0.32.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/download/v0.32.0/Stellar-Horizons-Portable-0.32.0-x64.exe",
+    "size": 226162396,
+    "sha256": "817bd7bf5be947df631d8b0bd83c59078563a42a705c4d7a2687d92085d9aafc",
+    "notes": {
+      "de": "Planetare Industrie: Förderköpfe, Aufbereitung und Fabriken auf der Planetenoberfläche.\nStabilerer Rechenkern: Absturz mit Meldung, Notfall-Stand und Neustart.\nErste Fassung über den Launcher.",
+      "en": "Planetary industry: extractors, processing and factories on the planet surface.\nMore robust simulation core: crash message, emergency save and restart.\nFirst version delivered through the launcher.",
+      "fr": "Industrie planétaire : extracteurs, traitement et usines à la surface des planètes.\nCœur de simulation plus robuste : message en cas de plantage, sauvegarde d’urgence et redémarrage.\nPremière version distribuée par le lanceur."
+    },
+    "notesUrl": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/tag/v0.32.0"
+  },
+  "launcher": {
+    "version": "1.0.0",
+    "url": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/latest"
+  },
+  "news": [
+    {
+      "id": "launcher-1",
+      "date": "2026-12-06",
+      "tag": "release",
+      "title": {
+        "de": "Der Stellar-Horizons-Launcher ist da",
+        "en": "The Stellar Horizons launcher is here",
+        "fr": "Le lanceur de Stellar Horizons est arrivé"
+      },
+      "body": {
+        "de": "Der Launcher lädt das Spiel herunter, prüft jede Datei per Prüfsumme und hält dich mit Neuigkeiten und Updates auf dem Laufenden. Spielstände bleiben bei jedem Update erhalten.",
+        "en": "The launcher downloads the game, verifies every file by checksum and keeps you up to date with news and updates. Your saves are kept with every update.",
+        "fr": "Le lanceur télécharge le jeu, vérifie chaque fichier par somme de contrôle et vous tient informé des actualités et mises à jour. Vos sauvegardes sont conservées à chaque mise à jour."
+      }
+    },
+    {
+      "id": "pi-1",
+      "date": "2026-12-05",
+      "tag": "patch",
+      "title": {
+        "de": "Planetare Industrie",
+        "en": "Planetary industry",
+        "fr": "Industrie planétaire"
+      },
+      "body": {
+        "de": "Förderköpfe, Aufbereitung und Fabriken direkt auf der Planetenoberfläche, mit frei wählbaren Standorten auf Globus und Karte. Gasriesen liefern Gas, Gürtel liefern Oberflächenerze.",
+        "en": "Extractors, processing and factories right on the planet surface, with freely chosen sites on the globe and map. Gas giants supply gas, belts supply surface ores.",
+        "fr": "Extracteurs, traitement et usines directement à la surface des planètes, avec des emplacements libres sur le globe et la carte. Les géantes gazeuses fournissent du gaz, les ceintures des minerais de surface."
+      },
+      "url": "https://zyrox-de.itch.io/stellar-horizons"
+    },
+    {
+      "id": "core-1",
+      "date": "2026-12-06",
+      "tag": "dev",
+      "title": {
+        "de": "Stabilerer Rechenkern",
+        "en": "A more robust simulation core",
+        "fr": "Un cœur de simulation plus robuste"
+      },
+      "body": {
+        "de": "Stürzt der Simulationskern ab, zeigt das Spiel jetzt eine Meldung, sichert einen Notfall-Stand und startet neu, statt einzufrieren.",
+        "en": "If the simulation core crashes, the game now shows a message, keeps an emergency save and restarts instead of freezing.",
+        "fr": "Si le cœur de simulation plante, le jeu affiche désormais un message, conserve une sauvegarde d’urgence et redémarre au lieu de se figer."
+      }
+    }
+  ]
+}
