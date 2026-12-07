@@ -1,23 +1,38 @@
 {
   "format": 1,
   "game": {
-    "version": "0.32.0",
+    "version": "0.33.0",
     "date": "2026-12-06",
-    "url": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/download/v0.32.0/Stellar-Horizons-Portable-0.32.0-x64.exe",
-    "size": 226162396,
-    "sha256": "817bd7bf5be947df631d8b0bd83c59078563a42a705c4d7a2687d92085d9aafc",
+    "url": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/download/v0.33.0/Stellar-Horizons-Portable-0.33.0-x64.exe",
+    "size": 228116358,
+    "sha256": "c70ffe326768b0c8820918f14d6dd8672f5bdcabacea79aa64cb4a922a30292f",
     "notes": {
-      "de": "Planetare Industrie: Förderköpfe, Aufbereitung und Fabriken auf der Planetenoberfläche.\nStabilerer Rechenkern: Absturz mit Meldung, Notfall-Stand und Neustart.\nErste Fassung über den Launcher.",
-      "en": "Planetary industry: extractors, processing and factories on the planet surface.\nMore robust simulation core: crash message, emergency save and restart.\nFirst version delivered through the launcher.",
-      "fr": "Industrie planétaire : extracteurs, traitement et usines à la surface des planètes.\nCœur de simulation plus robuste : message en cas de plantage, sauvegarde d’urgence et redémarrage.\nPremière version distribuée par le lanceur."
+      "de": "Galaxien mit 1.000, 3.000 und 10.000 Systemen, Ringe und Sicherheitsstufen.\nKarrierestart: als eigene Firma unter Großreichen und bestehenden Firmen beginnen, Aufträge von 18 Ansprechpartnern.\nDeutlich flüssigere Galaxiekarte und schnellere Simulation in großen Galaxien.",
+      "en": "Galaxies with 1,000, 3,000 and 10,000 systems, rings and security levels.\nCareer start: begin as your own company among great empires and established companies, jobs from 18 contacts.\nMuch smoother galaxy map and faster simulation in large galaxies.",
+      "fr": "Galaxies de 1 000, 3 000 et 10 000 systèmes, anneaux et niveaux de sécurité.\nDébut de carrière : commencer comme entreprise parmi de grands empires et des entreprises établies, missions de 18 contacts.\nCarte galactique bien plus fluide et simulation plus rapide dans les grandes galaxies."
     },
-    "notesUrl": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/tag/v0.32.0"
+    "notesUrl": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/tag/v0.33.0"
   },
   "launcher": {
     "version": "1.0.0",
     "url": "https://github.com/ZyroxGER/stellar-horizons-releases/releases/latest"
   },
   "news": [
+    {
+      "id": "career-1",
+      "date": "2026-12-06",
+      "tag": "release",
+      "title": {
+        "de": "Karrierestart und Galaxien bis 10.000 Systeme",
+        "en": "Career start and galaxies of up to 10,000 systems",
+        "fr": "Début de carrière et galaxies jusqu’à 10 000 systèmes"
+      },
+      "body": {
+        "de": "Neue Galaxiegrößen mit 1.000, 3.000 und 10.000 Systemen, gegliedert in fünf Ringe mit Sicherheitsstufen. Im neuen Karrierestart beginnst du als kleine Firma zwischen 20 bis 40 fertigen Großreichen und arbeitest dich mit Handel und Aufträgen von 18 Ansprechpartnern hoch.",
+        "en": "New galaxy sizes with 1,000, 3,000 and 10,000 systems, divided into five rings with security levels. In the new career start you begin as a small company among 20 to 40 established great empires and work your way up through trade and jobs from 18 contacts.",
+        "fr": "Nouvelles tailles de galaxie de 1 000, 3 000 et 10 000 systèmes, réparties en cinq anneaux avec niveaux de sécurité. Dans le nouveau début de carrière, vous commencez comme petite entreprise parmi 20 à 40 grands empires établis et progressez grâce au commerce et aux missions de 18 contacts."
+      }
+    },
     {
       "id": "launcher-1",
       "date": "2026-12-06",
